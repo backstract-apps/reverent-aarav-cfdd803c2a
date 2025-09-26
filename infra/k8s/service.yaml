@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: reverent-aarav-cfdd803c2a-srv
+spec:
+  selector:
+    app: reverent-aarav-cfdd803c2a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
